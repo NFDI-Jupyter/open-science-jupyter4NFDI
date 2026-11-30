@@ -1,11 +1,8 @@
 [![Try it in Jupyter4NFDI](https://img.shields.io/badge/Run%20in-Jupyter4NFDI-blue?logo=jupyter)](https://hub.nfdi-jupyter.de/v2/gh/NFDI-Jupyter/open-science-jupyter4NFDI/HEAD?system=deNBI-Cloud&flavor=m1)
-[![Runs on Jupyter4NFDI](https://github.com/apawlik/open-science-jupyter4NFDI/actions/workflows/jupyter4nfdi.yml/badge.svg)](https://github.com/apawlik/open-science-jupyter4NFDI/actions/workflows/jupyter4nfdi.yml)
+[![Runs on Jupyter4NFDI](https://github.com/NFDI-Jupyter/open-science-jupyter4NFDI/actions/workflows/jupyter4nfdi.yml/badge.svg)](https://github.com/NFDI-Jupyter/open-science-jupyter4NFDI/actions/workflows/jupyter4nfdi.yml)
 
 # FAIR and Open Science with Jupyter4NFDI
-This is a training course on Open Science. You can intearact with the bits of code included in this material by launching this repository in:
-- [myBinder](https://mybinder.org/v2/gh/apawlik/open-science-jupyter4NFDI/HEAD) (no login required but any changes you make will not be saved);
-- [Jupyter4NFDI](https://hub.nfdi-jupyter.de/v2/gh/apawlik/open-science-jupyter4NFDI/HEAD) (requires login).
- 
+This is a training course on Open Science. You can try it out on [Jupyter4NFDI](https://hub.nfdi-jupyter.de/v2/gh/NFDI-Jupyter/open-science-jupyter4NFDI/HEAD?system=deNBI-Cloud&flavor=m1) (requires login)
 This repository is an example of training material which can be run on Jupyter4NFDI infrastructure. 
 
 ## Resources
